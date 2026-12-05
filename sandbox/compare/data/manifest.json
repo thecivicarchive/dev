@@ -1,0 +1,1380 @@
+{
+ "method": "compare-1.0",
+ "built": "2026-12-04T20:24:43",
+ "measures": [
+  {
+   "id": "intro",
+   "group": "Volume introduced",
+   "name": "Bills and joint resolutions introduced",
+   "unit": "measures",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Bills and joint resolutions"
+    },
+    {
+     "id": "bill",
+     "name": "Bills"
+    },
+    {
+     "id": "jres",
+     "name": "Joint resolutions"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Each bill (H.R., S.) and joint resolution (H.J.Res., S.J.Res.) counted once, on the day it was introduced, in the chamber where it was introduced. Simple and concurrent resolutions are left out (see what is not loaded yet).",
+   "cannot": [
+    "Nothing about size or seriousness: a one-line naming bill counts the same as a 1,000-page one.",
+    "A measure reintroduced every Congress is counted in each Congress.",
+    "The same idea introduced in both chambers (companion bills) is counted twice."
+   ],
+   "sources": [
+    "billstatus"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "intro.pairs",
+   "group": "Volume introduced",
+   "name": "Introduced measures marked identical to one in the other chamber",
+   "unit": "pairs",
+   "kind": "count",
+   "chambers": [
+    "T"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Pairs"
+    }
+   ],
+   "addable": false,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Pairs of measures of this Congress, one from each chamber, that the record marks as identical to each other, each pair counted once, on the day its second measure was introduced.",
+   "cannot": [
+    "Only what the Library of Congress has marked: unmarked companions are missed.",
+    "A pair says the texts were identical when marked, not that they stayed so."
+   ],
+   "sources": [
+    "billstatus"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "cmte.hearing",
+   "group": "Movement through committee",
+   "name": "Measures with a committee hearing on record",
+   "unit": "measures",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Measures"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": 0.5,
+   "def": "Each measure counted once per chamber, on the first day the record shows a committee of that chamber held a hearing on it.",
+   "cannot": [
+    "Hearings on a subject rather than on a measure are not in the bill record at all.",
+    "How long or how many hearings: a measure is counted once."
+   ],
+   "sources": [
+    "billstatus"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "cmte.markup",
+   "group": "Movement through committee",
+   "name": "Measures marked up in committee",
+   "unit": "measures",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Measures"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": 0.5,
+   "def": "Each measure counted once per chamber, on the first day the record shows a committee of that chamber held a markup of it.",
+   "cannot": [
+    "A markup can end without a vote to report the measure.",
+    "A markup by a subcommittee counts the same."
+   ],
+   "sources": [
+    "billstatus"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "cmte.reported",
+   "group": "Movement through committee",
+   "name": "Measures a committee ordered reported or reported",
+   "unit": "measures",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Measures"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Each measure counted once per chamber, on the first day a committee of that chamber ordered it reported or reported it (the site's own rule for 'reported').",
+   "cannot": [
+    "A report can be filed without the measure ever reaching the floor.",
+    "A measure several committees reported is counted once per chamber."
+   ],
+   "sources": [
+    "billstatus"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "cmte.discharged",
+   "group": "Movement through committee",
+   "name": "Measures discharged from a committee",
+   "unit": "measures",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Measures"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Each measure counted once per chamber, on the first day the record shows it discharged from a committee of that chamber.",
+   "cannot": [
+    "In the Senate most discharges are routine, by unanimous consent; in the House a discharge petition is rare and different. The record uses one word for both."
+   ],
+   "sources": [
+    "billstatus"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "cmte.reports",
+   "group": "Movement through committee",
+   "name": "Committee reports filed",
+   "unit": "reports",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Reports"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Each distinct committee report citation (H. Rept., S. Rept.) on a measure of this Congress, counted once, on the day of the first action that names it; the chamber is the report's own.",
+   "cannot": [
+    "A report's length or content.",
+    "A report whose date the actions never name is counted in the whole-Congress total only."
+   ],
+   "sources": [
+    "billstatus"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "floor.any",
+   "group": "Movement on the floors",
+   "name": "Measures with any floor action",
+   "unit": "measures",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S",
+    "T"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Measures"
+    }
+   ],
+   "addable": false,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Each measure counted once per chamber, on the first day of a floor action in that chamber (the House's floor actions, or the Senate's own). With both chambers together, each measure is counted once.",
+   "cannot": [
+    "Floor time spent: a measure debated for weeks counts once.",
+    "A measure whose text moved inside another measure never reaches the floor itself."
+   ],
+   "sources": [
+    "billstatus"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "pass",
+   "group": "Movement on the floors",
+   "name": "Measures that passed a chamber",
+   "unit": "measures",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Measures"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Each measure in the catalog counted once per chamber, on the day of its first passage or resolve-differences vote in that chamber whose result was 'Passed' or 'Agreed to'. Votes are read for every measure the catalog holds: bills, joint resolutions, and the simple and concurrent resolutions it keeps, as the site's own pages count them.",
+   "cannot": [
+    "The record's 'agreed to' is not always passage: only passage and resolve-differences votes count here.",
+    "Passing one chamber says nothing about the other.",
+    "A simple or concurrent resolution is in the catalog only when a chamber held a recorded vote on it or it would impeach, censure or expel someone, so one agreed to by voice is missing."
+   ],
+   "sources": [
+    "billstatus",
+    "rollcalls"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "pass.both",
+   "group": "Movement on the floors",
+   "name": "Measures that passed both chambers",
+   "unit": "measures",
+   "kind": "count",
+   "chambers": [
+    "T"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Measures"
+    }
+   ],
+   "addable": false,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Measures that passed the House and the Senate (as above), counted once, on the later of the two days.",
+   "cannot": [
+    "The two chambers may have passed different texts."
+   ],
+   "sources": [
+    "billstatus",
+    "rollcalls"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "pres",
+   "group": "Movement on the floors",
+   "name": "Measures presented to the President",
+   "unit": "measures",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Measures"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Each measure counted once, on the first day of the action 'Presented to President.'; the chamber is the one it began in.",
+   "cannot": [
+    "Presenting is a step of the enrolled text, not a sign of the President's view."
+   ],
+   "sources": [
+    "billstatus"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "law",
+   "group": "Movement on the floors",
+   "name": "Laws enacted",
+   "unit": "laws",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Public and private"
+    },
+    {
+     "id": "pub",
+     "name": "Public laws"
+    },
+    {
+     "id": "pvt",
+     "name": "Private laws"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Distinct law numbers, each counted once, on the first day of the action 'Became Public Law No: ...' or 'Became Private Law No: ...'; the chamber is the one the measure began in.",
+   "cannot": [
+    "A count of laws says nothing about their size or effect.",
+    "One law can carry the text of hundreds of other measures (an omnibus); a post office naming counts the same as an appropriations act."
+   ],
+   "sources": [
+    "billstatus"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "law.inside",
+   "group": "Movement on the floors",
+   "name": "Measures the record says were enacted inside another law",
+   "unit": "measures",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Measures"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Measures the record marks as 'Became law' with no law action of their own, counted on the day the law that carried them was enacted (found from the law number the record gives).",
+   "cannot": [
+    "Only what the Library of Congress has marked: partial inclusions are usually unmarked."
+   ],
+   "sources": [
+    "billstatus"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "veto",
+   "group": "Movement on the floors",
+   "name": "Measures vetoed",
+   "unit": "measures",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Regular and pocket"
+    },
+    {
+     "id": "reg",
+     "name": "Regular vetoes"
+    },
+    {
+     "id": "pocket",
+     "name": "Pocket vetoes"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Each measure counted once, on the first day of the action 'Vetoed by President.' or 'Pocket Vetoed by President.'; the chamber is the one it began in.",
+   "cannot": [
+    "A veto threat that stopped a measure earlier is not in the bill record."
+   ],
+   "sources": [
+    "billstatus"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "veto.try",
+   "group": "Movement on the floors",
+   "name": "Veto override votes",
+   "unit": "votes",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Every override vote"
+    },
+    {
+     "id": "ok",
+     "name": "Override succeeded"
+    },
+    {
+     "id": "no",
+     "name": "Override failed"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Each floor vote the record files as a veto override, on its day, in the chamber that took it, by its result.",
+   "cannot": [
+    "Why members voted as they did."
+   ],
+   "sources": [
+    "billstatus",
+    "rollcalls"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "votes.all",
+   "group": "Recorded votes and how the parties voted",
+   "name": "Recorded votes taken, every kind",
+   "unit": "votes",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Votes"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Each chamber's own list of its roll calls (quorum calls left out), counted on the day taken.",
+   "cannot": [
+    "Nominations, amendments and procedural votes count the same as a vote on passage; a vote's weight is not measured."
+   ],
+   "sources": [
+    "record",
+    "chamber-votes"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "votes.meas",
+   "group": "Recorded votes and how the parties voted",
+   "name": "Recorded votes on measures in the catalog",
+   "unit": "votes",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Votes"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Floor votes the bill record ties to a bill or joint resolution, or to a resolution the catalog keeps, taken by a recorded vote, counted on the day taken.",
+   "cannot": [
+    "The catalog links only votes on measures; nominations are not measures."
+   ],
+   "sources": [
+    "billstatus",
+    "rollcalls"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "fp",
+   "group": "Recorded votes and how the parties voted",
+   "name": "Final passage votes, by kind",
+   "unit": "votes",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "rec",
+     "name": "Recorded final passage votes"
+    },
+    {
+     "id": "both",
+     "name": "Both parties' majorities voted yes"
+    },
+    {
+     "id": "party",
+     "name": "Party-line"
+    },
+    {
+     "id": "close",
+     "name": "Close (10 points or less)"
+    },
+    {
+     "id": "notally",
+     "name": "No tally (voice, consent or deemed)"
+    },
+    {
+     "id": "other",
+     "name": "Recorded, none of these"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Each chamber's last passage or resolve-differences vote on each measure in the catalog, counted on its day. Votes are read for every measure the catalog holds: bills, joint resolutions, and the simple and concurrent resolutions it keeps, as the site's own pages count them. 'Both parties' majorities yes': more Democrats and more Republicans voted yes than no. 'Party-line': one party's majority voted yes and the other's did not. 'Close': yeas and nays within 10 percent of the votes cast. These are flags, not slices: a close vote can also be party-line. 'No tally': passed by voice vote, unanimous consent or a rule.",
+   "cannot": [
+    "Why anyone voted as they did; whether the measure mattered.",
+    "A unanimous-consent passage hides every member's position.",
+    "A simple or concurrent resolution is in the catalog only when a chamber held a recorded vote on it or it would impeach, censure or expel someone, so one agreed to by voice is missing."
+   ],
+   "sources": [
+    "billstatus",
+    "rollcalls"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "fp.share",
+   "group": "Recorded votes and how the parties voted",
+   "name": "Share of recorded final passage votes, by kind",
+   "unit": "percent",
+   "kind": "share",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "both",
+     "name": "Both parties' majorities yes"
+    },
+    {
+     "id": "party",
+     "name": "Party-line"
+    },
+    {
+     "id": "close",
+     "name": "Close (10 points or less)"
+    },
+    {
+     "id": "other",
+     "name": "Recorded, none of these"
+    }
+   ],
+   "addable": true,
+   "months": false,
+   "from": 108,
+   "threshold": null,
+   "def": "Of the recorded final passage votes so far (above), the share in each kind. The count stands beside every share.",
+   "cannot": [
+    "A share of a small number moves a lot.",
+    "Votes taken without a tally are not in the base at all."
+   ],
+   "sources": [
+    "billstatus",
+    "rollcalls"
+   ],
+   "ratio": false,
+   "den": "rec",
+   "num": "fp",
+   "divide": 1
+  },
+  {
+   "id": "spon.members",
+   "group": "Sponsorship and cosponsorship",
+   "name": "Members who sponsored at least one measure",
+   "unit": "members",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Members"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Each member counted once, on the day their first bill or joint resolution of this Congress was introduced; the chamber is the measure's own.",
+   "cannot": [
+    "Sponsoring is not a sign of effect: many measures are messages or constituents' requests."
+   ],
+   "sources": [
+    "billstatus"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "spon.per",
+   "group": "Sponsorship and cosponsorship",
+   "name": "Measures per sponsoring member (median)",
+   "unit": "measures",
+   "kind": "dist",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Median"
+    }
+   ],
+   "addable": true,
+   "months": false,
+   "from": 108,
+   "threshold": null,
+   "def": "Among members who had sponsored at least one measure by the day shown, the median number of bills and joint resolutions each had sponsored, with the middle half (quartiles) beside it.",
+   "cannot": [
+    "A member who sponsors many measures is not thereby more effective.",
+    "No member is named here, and members are not put in order."
+   ],
+   "sources": [
+    "billstatus"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "cosp",
+   "group": "Sponsorship and cosponsorship",
+   "name": "Cosponsorships",
+   "unit": "cosponsorships",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "All"
+    },
+    {
+     "id": "orig",
+     "name": "Original (at introduction)"
+    },
+    {
+     "id": "later",
+     "name": "Added later"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Each member's cosponsorship of a measure, not withdrawn, counted on the day they joined; the chamber is the measure's own.",
+   "cannot": [
+    "Signing on costs nothing; sign-on campaigns raise counts."
+   ],
+   "sources": [
+    "billstatus"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "cosp.cross",
+   "group": "Sponsorship and cosponsorship",
+   "name": "Measures with a cosponsor from another party",
+   "unit": "measures",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Measures"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Each measure counted once, on the first day a cosponsor whose party differs from the sponsor's joined (and did not withdraw). An Independent counts as another party.",
+   "cannot": [
+    "One cosponsor is enough: this is not a measure of support across parties.",
+    "Party is the member's party in the roster for this Congress."
+   ],
+   "sources": [
+    "billstatus"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "t.step",
+   "group": "Time from introduction to each step",
+   "name": "Days from introduction to a step (median)",
+   "unit": "days",
+   "kind": "dist",
+   "chambers": [
+    "T"
+   ],
+   "cuts": [
+    {
+     "id": "reported",
+     "name": "Reported by a committee"
+    },
+    {
+     "id": "floor",
+     "name": "Any floor action"
+    },
+    {
+     "id": "pass1",
+     "name": "Passed a first chamber"
+    },
+    {
+     "id": "both",
+     "name": "Passed both chambers"
+    },
+    {
+     "id": "law",
+     "name": "Became law"
+    }
+   ],
+   "addable": false,
+   "months": false,
+   "from": 108,
+   "threshold": null,
+   "def": "Among measures that had reached the step by the day shown, the median number of days from introduction to the step, with the middle half beside it, and the share of every measure introduced by that day that had reached it.",
+   "cannot": [
+    "The median of the few that moved says nothing about the many that did not: read it with the share.",
+    "Time on the calendar is not time worked."
+   ],
+   "sources": [
+    "billstatus"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "cal.days",
+   "group": "The floor calendar",
+   "name": "Days in session",
+   "unit": "days",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Every meeting"
+    },
+    {
+     "id": "full",
+     "name": "Full days"
+    },
+    {
+     "id": "proforma",
+     "name": "Pro forma days"
+    },
+    {
+     "id": "brief",
+     "name": "Brief (under 30 minutes)"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 119,
+   "threshold": null,
+   "def": "Calendar days with a meeting of the chamber in the Congressional Record's Daily Digest, by kind.",
+   "cannot": [
+    "Work done on a day; committee days are not floor days."
+   ],
+   "sources": [
+    "record",
+    "chamber-votes"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "cal.hours",
+   "group": "The floor calendar",
+   "name": "Hours on the floor",
+   "unit": "hours",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "net",
+     "name": "Listed recesses taken out"
+    },
+    {
+     "id": "gross",
+     "name": "Listed recesses counted"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 119,
+   "threshold": null,
+   "def": "Time from each day's opening to its adjournment in the Daily Digest; the main figure takes out the recesses the Record lists.",
+   "cannot": [
+    "The Record's own year-end way of counting time differs a little from ours; it is not loaded here."
+   ],
+   "sources": [
+    "record",
+    "chamber-votes"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 60
+  },
+  {
+   "id": "cal.voteday",
+   "group": "The floor calendar",
+   "name": "Days with recorded votes",
+   "unit": "days",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Days"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 119,
+   "threshold": null,
+   "def": "Calendar days on which the chamber took at least one recorded vote (its own list, quorum calls left out).",
+   "cannot": [
+    "How many votes, or on what."
+   ],
+   "sources": [
+    "record",
+    "chamber-votes"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "cal.vpd",
+   "group": "The floor calendar",
+   "name": "Recorded votes per full day",
+   "unit": "votes a day",
+   "kind": "share",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Votes per full day"
+    }
+   ],
+   "addable": false,
+   "months": false,
+   "from": 119,
+   "threshold": null,
+   "def": "Recorded votes taken on full days, divided by the number of full days so far.",
+   "cannot": [
+    "A day of many quick votes and a day of one long debate are not told apart."
+   ],
+   "sources": [
+    "record",
+    "chamber-votes"
+   ],
+   "ratio": true,
+   "den": "cal.days|full",
+   "num": "cal.vfull",
+   "divide": 1
+  },
+  {
+   "id": "mem.seats",
+   "group": "Members",
+   "name": "Seats held, by party",
+   "unit": "seats",
+   "kind": "level",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "D",
+     "name": "Democrats"
+    },
+    {
+     "id": "R",
+     "name": "Republicans"
+    },
+    {
+     "id": "I",
+     "name": "Independents"
+    },
+    {
+     "id": "vacant",
+     "name": "Vacant"
+    }
+   ],
+   "addable": false,
+   "months": false,
+   "from": 108,
+   "threshold": null,
+   "def": "Members serving on the day, by the party the roster gives for that stretch of service. House figures are the 435 voting seats; the delegates and the Resident Commissioner are left out. Vacant: seats with no member serving.",
+   "cannot": [
+    "Seats are not control: which party organized each chamber is not inferred here, and is not loaded yet.",
+    "A seat vacant for a day between two members is counted vacant that day."
+   ],
+   "sources": [
+    "roster"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "mem.arrive",
+   "group": "Members",
+   "name": "Members who arrived after the opening day",
+   "unit": "members",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Members"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Stretches of service that began after the Congress's first day and do not continue an earlier stretch in the same seat, counted on the day they began.",
+   "cannot": [
+    "Why someone arrived is mostly not in the roster: the page never guesses a reason."
+   ],
+   "sources": [
+    "roster"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "mem.depart",
+   "group": "Members",
+   "name": "Members who left before the close",
+   "unit": "members",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Members"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Stretches of service that ended before the Congress's last day and are not continued by a later stretch in the same seat, counted on the day they ended.",
+   "cannot": [
+    "Why someone left (death, resignation, another office) is mostly not in the roster."
+   ],
+   "sources": [
+    "roster"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  },
+  {
+   "id": "mem.switch",
+   "group": "Members",
+   "name": "Party changes during the Congress",
+   "unit": "members",
+   "kind": "count",
+   "chambers": [
+    "H",
+    "S"
+   ],
+   "cuts": [
+    {
+     "id": "all",
+     "name": "Members"
+    }
+   ],
+   "addable": true,
+   "months": true,
+   "from": 108,
+   "threshold": null,
+   "def": "Members whose roster party changed during the Congress in the same seat, counted on the day the new party began.",
+   "cannot": [
+    "Why: not in the roster."
+   ],
+   "sources": [
+    "roster"
+   ],
+   "ratio": false,
+   "den": null,
+   "num": null,
+   "divide": 1
+  }
+ ],
+ "groups": [
+  "Volume introduced",
+  "Movement through committee",
+  "Movement on the floors",
+  "Recorded votes and how the parties voted",
+  "Sponsorship and cosponsorship",
+  "Time from introduction to each step",
+  "The floor calendar",
+  "Members"
+ ],
+ "sources": {
+  "billstatus": {
+   "name": "Bill Status bulk data (Government Publishing Office and the Library of Congress)",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS",
+   "kind": "official"
+  },
+  "rollcalls": {
+   "name": "Roll-call files of the Clerk of the House and the Senate",
+   "url": "https://clerk.house.gov/Votes",
+   "kind": "official"
+  },
+  "roster": {
+   "name": "The congress-legislators roster (public domain, a public project kept from official records)",
+   "url": "https://github.com/unitedstates/congress-legislators",
+   "kind": "secondary"
+  },
+  "record": {
+   "name": "The Congressional Record, Daily Digest",
+   "url": "https://www.govinfo.gov/app/collection/crec",
+   "kind": "official"
+  },
+  "chamber-votes": {
+   "name": "Each chamber's own list of its roll calls (the Clerk's roll-call files; the Senate's vote lists)",
+   "url": "https://www.senate.gov/legislative/votes_new.htm",
+   "kind": "official"
+  }
+ },
+ "not_loaded": [
+  {
+   "id": "resume",
+   "what": "The Congressional Record's own year-end totals (Résumé of Congressional Activity): simple and concurrent resolutions introduced, the chambers' own counts to check ours against, and Congresses before 2003",
+   "why": "A new use of a source waiting for approval."
+  },
+  {
+   "id": "facts",
+   "what": "Who held each chamber and the presidency, and each chamber's seats by party at opening and close as the chamber's own page states them",
+   "why": "Sources waiting for approval (the Senate's and the House's reference pages, the list of Presidents)."
+  },
+  {
+   "id": "sessions",
+   "what": "Each session's own opening and closing dates",
+   "why": "A source waiting for approval (the Senate's Dates of Sessions page). Until then, 'by session' counts each year of the Congress from January 3, the day the Constitution sets."
+  },
+  {
+   "id": "earlier-calendar",
+   "what": "Days and hours in session, and every recorded vote, for Congresses before the 119th",
+   "why": "Reading the Daily Digest for earlier Congresses is waiting for approval."
+  },
+  {
+   "id": "res",
+   "what": "Simple and concurrent resolutions",
+   "why": "The catalog keeps only the notable ones, so a count from it would be incomplete; the Record's totals are waiting for approval."
+  },
+  {
+   "id": "pass.diff",
+   "what": "Measures that passed both chambers with differences unresolved, day by day",
+   "why": "Not built in this version."
+  },
+  {
+   "id": "cal.off",
+   "what": "Planned days called off",
+   "why": "The chambers' plans are kept only for the 119th; not built into this page yet."
+  }
+ ],
+ "congresses": [
+  {
+   "n": 109,
+   "name": "109th Congress",
+   "file": "c109.6b69c874fdbe.json",
+   "bytes": 79531,
+   "start": "2005-01-03",
+   "days": 730,
+   "as_of": "2007-01-02",
+   "as_of_day": 730,
+   "complete": true,
+   "inputs_sha256": "19dfd82ad6f8b644227c2431758b3b2e1a6bb0fd98fed62ace9b333912041c10",
+   "built_from": "congress_109.sqlite"
+  },
+  {
+   "n": 111,
+   "name": "111th Congress",
+   "file": "c111.1a5a135bc64b.json",
+   "bytes": 83643,
+   "start": "2009-01-03",
+   "days": 730,
+   "as_of": "2011-01-02",
+   "as_of_day": 730,
+   "complete": true,
+   "inputs_sha256": "84ce711dfad321c7a0ec80fbca4185b86b69e6ab9948dd547073aef4284fa1ec",
+   "built_from": "congress_111.sqlite"
+  },
+  {
+   "n": 112,
+   "name": "112th Congress",
+   "file": "c112.2b066944bc39.json",
+   "bytes": 79828,
+   "start": "2011-01-03",
+   "days": 731,
+   "as_of": "2013-01-02",
+   "as_of_day": 731,
+   "complete": true,
+   "inputs_sha256": "89f70810050a83e1275be24dba2400f7a27b5bc521d4dcb9f0e37da61ded6f9f",
+   "built_from": "congress_112.sqlite"
+  },
+  {
+   "n": 113,
+   "name": "113th Congress",
+   "file": "c113.a786eb938982.json",
+   "bytes": 76434,
+   "start": "2013-01-03",
+   "days": 730,
+   "as_of": "2015-01-02",
+   "as_of_day": 730,
+   "complete": true,
+   "inputs_sha256": "695499eb941767ba4f8452cbd24c4277ffadd11ef4e076343bbdd2d8c206e8d5",
+   "built_from": "congress_113.sqlite"
+  },
+  {
+   "n": 114,
+   "name": "114th Congress",
+   "file": "c114.782b42cce188.json",
+   "bytes": 80408,
+   "start": "2015-01-03",
+   "days": 731,
+   "as_of": "2017-01-02",
+   "as_of_day": 731,
+   "complete": true,
+   "inputs_sha256": "ab6907640f10f3a81d037d9a1a97c245631e07b3e54030ad625903a61fc0e542",
+   "built_from": "congress_114.sqlite"
+  },
+  {
+   "n": 115,
+   "name": "115th Congress",
+   "file": "c115.34f549e5ffc5.json",
+   "bytes": 82954,
+   "start": "2017-01-03",
+   "days": 730,
+   "as_of": "2019-01-02",
+   "as_of_day": 730,
+   "complete": true,
+   "inputs_sha256": "ce3c3e9185fe3a232e6315a6bad26d4a22bb0dd8ea3a051f40b9a1c07dcf902d",
+   "built_from": "congress_115.sqlite"
+  },
+  {
+   "n": 116,
+   "name": "116th Congress",
+   "file": "c116.44996e912c1a.json",
+   "bytes": 79897,
+   "start": "2019-01-03",
+   "days": 731,
+   "as_of": "2021-01-02",
+   "as_of_day": 731,
+   "complete": true,
+   "inputs_sha256": "89c024c7ec7c3e623de67d04c513948cad62d6cf55e79cd45644582df2ff8d61",
+   "built_from": "congress_116.sqlite"
+  },
+  {
+   "n": 117,
+   "name": "117th Congress",
+   "file": "c117.2fc5e3aca3a6.json",
+   "bytes": 78408,
+   "start": "2021-01-03",
+   "days": 730,
+   "as_of": "2023-01-02",
+   "as_of_day": 730,
+   "complete": true,
+   "inputs_sha256": "cbd8782d5e371b54c397b476a6b1a97d15bd198854de1fc421a262bf8a2c760e",
+   "built_from": "congress_117.sqlite"
+  },
+  {
+   "n": 118,
+   "name": "118th Congress",
+   "file": "c118.5ec78d4de1c2.json",
+   "bytes": 77877,
+   "start": "2023-01-03",
+   "days": 731,
+   "as_of": "2025-01-02",
+   "as_of_day": 731,
+   "complete": true,
+   "inputs_sha256": "1883a2f5c11aa7812a72a30dda30610e7457ce47bc4eaf3360324e8e518dae1b",
+   "built_from": "congress_118.sqlite"
+  },
+  {
+   "n": 119,
+   "name": "119th Congress",
+   "file": "c119.e431d6ca6159.json",
+   "bytes": 94356,
+   "start": "2025-01-03",
+   "days": 730,
+   "as_of": "2026-12-03",
+   "as_of_day": 700,
+   "complete": false,
+   "inputs_sha256": "f34c6b1535864ab2093a19f9fadcd8fff321ce14c509b420af388983ec1333b3",
+   "built_from": "congress_119.sqlite"
+  }
+ ],
+ "skipped": []
+}
